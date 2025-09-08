@@ -1,0 +1,161 @@
+
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== GENERAL ====== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* ====== HEADER ====== */
+header {
+    background-color: #e53935; /* Rojo */
+    color: white;
+    padding: 1rem;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    white-space: nowrap;
+    margin-right: 2rem;
+}
+
+/* ====== NAV ====== */
+nav {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.4rem 0.8rem;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ====== CONTENEDOR GENERAL ====== */
+.department-container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.department-container h2 {
+    color: #000;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    text-align: center;
+}
+
+/* ====== CONTENIDO EN 2 COLUMNAS ====== */
+.department-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap; /* en móviles se apila */
+}
+
+/* Texto */
+.department-text {
+    flex: 1;
+    min-width: 300px;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Imagen */
+.department-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.department-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ====== BOTÓN VOLVER ====== */
+.back-button {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.6rem 1.2rem;
+    background-color: #e53935;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.back-button:hover {
+    background-color: #b71c1c;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #e53935;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+/* Media queries para responsividad */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    header h1 {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+    
+    nav {
+        justify-content: center;
+    }
+    
+    .department-content {
+        flex-direction: column;
+    }
+    
+    .department-text, .department-image {
+        min-width: 100%;
+    }
+}
